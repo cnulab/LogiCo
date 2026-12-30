@@ -192,7 +192,7 @@ def evaluation(args, model, validation_dataloader, test_dataloader, best_metrics
 
 
 if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description='')
+    parser = argparse.ArgumentParser(description='Training LogiCo.')
     parser.add_argument('--data_root', type=str, default='data', help='Dataset directory.')
     parser.add_argument('--ckpt_root', type=str, default='ckpt', help='Checkpoint directory.')
     parser.add_argument('--config_root', type=str, default='configs', help='Configuration file directory.')
