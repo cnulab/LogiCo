@@ -135,7 +135,7 @@ def main(args):
 
 
 if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description='')
+    parser = argparse.ArgumentParser(description='Evaluate LogiCo.')
 
     parser.add_argument('--data_root', type=str, default='data', help='Dataset directory.')
     parser.add_argument('--ckpt_root', type=str, default='ckpt', help='Checkpoint directory.')
