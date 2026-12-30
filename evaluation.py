@@ -143,7 +143,7 @@ if __name__ == '__main__':
     parser.add_argument('--dataset', type=str, default=r'mvtec_loco', choices=['mvtec_loco', 'mvtec', 'visa', 'realiad'])
     parser.add_argument('--category', type=str, default='breakfast_box', help='Image category.')
     parser.add_argument('--save_dir', type=str, default='saved_results')
-    parser.add_argument('--ckpt_file_name', type=str, default='LogiCo_best_ckpt.pkl')
+    parser.add_argument('--ckpt_file_name', type=str, required=True, help='checkpoint file name')
     parser.add_argument('--batch_size', type=int, default = 16)
     args = parser.parse_args()
 
